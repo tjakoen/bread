@@ -47,7 +47,7 @@ full doc map.
 
 The SSOT for what's operable is **`grain/ai/contract.ts`** (`SurfaceKind`, `ActionName`,
 `ACTIONS`, `RenderOp`). The composition root — the only place the layers meet — is
-**`tjakoen.github.io/server.ts`**. The reference surface is the **hero desk** (the home route `/`),
+**`tjakoen.github.io/src/server.ts`**. The reference surface is the **hero desk** (the home route `/`),
 where a human and the AI drive the same door.
 
 **Working mainly in one layer?** Each layer's repo carries its **own `CLAUDE.md`** —
@@ -79,7 +79,7 @@ to what I actually have?"
 ## Non-negotiables (see CONVENTIONS for the full rules)
 
 - **Layering:** `batch` imports nothing inward; `grain` imports nothing from `batch` (only the
-  `OpChannel` port); only `tjakoen.github.io/server.ts` wires the three. New design work goes in `grain`
+  `OpChannel` port); only `tjakoen.github.io/src/server.ts` wires the three. New design work goes in `grain`
   by default; domain-only work in `project`.
 - **One vocabulary:** verbs/surfaces live in `grain/ai/contract.ts` — reference the registry in
   TS, never magic strings (HTML/browser-JS literals are the only exception, drift-guarded).
@@ -128,7 +128,7 @@ to **show the UI in a headless session** are in
 Querying the code graph: follow the published standard —
 <https://tjakoen.github.io/standards/graph>. Short version: `graphify query "<symbol>"` before you
 fan out grep, symbol names not English prose, and `graphify update .` after edits (AST-only, no API
-cost). This repo carries a graph at `graphify-out/`.
+cost). The graph at `graphify-out/` is generated on your machine and is not committed.
 
 ## Evidence: where a run lands its findings (LOOP section 4a)
 

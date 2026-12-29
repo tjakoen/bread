@@ -5,7 +5,7 @@
 A **no-build, AI-native web stack**, where every surface is addressable and operable by both a
 human and an AI through one shared vocabulary, and the AI's presence is a visible signal.
 
-[![Made with Claude](https://img.shields.io/badge/Made_with-Claude-D97757?logo=anthropic&logoColor=white)](https://tjakoen.github.io/notes/ten-times-zero)
+[![Made with Claude, Codex and DeepSeek](https://img.shields.io/badge/Made_with-Claude_%C2%B7_Codex_%C2%B7_DeepSeek-D97757)](https://portfolio.tjakoen.com/notes/ten-times-zero)
 ![Bun](https://img.shields.io/badge/Bun-000?logo=bun&logoColor=white)
 ![No build step](https://img.shields.io/badge/build_step-none-2ea44f)
 ![Runtime deps](https://img.shields.io/badge/runtime_deps-0-2ea44f)
@@ -74,7 +74,7 @@ interviews you, reads the stack for itself, and proposes which layers you actual
 a line: **<https://tjakoen.github.io/kickstart>**. Everything below is for running *this* stack's own
 source instead.
 
-Needs [Bun](https://bun.sh) (pinned `1.3.x`). There's nothing to clone here: `bread` is a map, not
+Needs [Bun](https://bun.sh) (the gates run `1.4.2`). There's nothing to clone here: `bread` is a map, not
 code. To run the stack yourself, clone the two source repos:
 
 ```sh
@@ -148,4 +148,4 @@ personal site's written content is all-rights-reserved; the product is proprieta
 Details in [`SPLIT-PLAN.md`](./docs/history/SPLIT-PLAN.md#licensing).
 
 ---
-🤖 **Built with Claude. I don't prompt and pray, I prompt and prove.** Every commit here is co-authored with an AI, on purpose. [How I actually work with AI, receipts and all →](https://tjakoen.github.io/notes/ten-times-zero)
+🤖 **Built with Claude, Codex and DeepSeek. I don't prompt and pray, I prompt and prove.** Every change here was made with an AI, on purpose, and every commit carries my name. [How I actually work with AI, receipts and all →](https://portfolio.tjakoen.com/notes/ten-times-zero)
