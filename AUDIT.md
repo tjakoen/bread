@@ -54,10 +54,9 @@ grep -rniE "\bdesk\b" batch grain --include=*.ts --include=*.js --include=*.css 
 ```
 GRAIN is product-agnostic: "the desk" is the **product** persona and belongs only to `project/` + `tjakoen.github.io/`. Use **"the AI"** as the neutral term in grain. Sole allowed exception: the `desk.stop` action name (rename deferred) — it shows up in `contract.ts`, `interaction-layer.ts`, and the `door.submit("desk.stop")` / `action: "desk.stop"` call sites. `desktop` is a false positive.
 
-### 6. Naming — memories `project-name-temporary`, `batch-rename-open-question`, org rule
+### 6. Naming — memories `project-name-temporary`, `batch-rename-open-question`
 - Product = **"Project"** (temporary) in docs; the old name lingers only in product UI (`tjakoen.github.io/pages/*`, `tjakoen.github.io/pages`) pending a product-rename pass.
 - GRAIN's default theme = **"Sourdough"** 🍞. BATCH = **B**un · **A**ddressable · **T**ypeScript · **C**SS · **H**tmx.
-- Company name is **"Career Team"** — never other spellings. `grep -rniE "career[ -]?team" . && eyeball casing`.
 
 ### 7. Docs synced — CLAUDE.md "change X → update Y" table
 For anything changed, walk its row (e.g. an action verb → `contract.ts` → reasoner → unit+integration tests → `docs/AI-INTERFACE.md`). **Docs are the single source; pages + the whitepaper are *projections* (teasers), never forks.**
