@@ -27,10 +27,10 @@ bun run doctor       # pantry doctor → the full alignment brief
 
 ### 2. Layering purity — CONVENTIONS §1
 ```bash
-grep -rn "import" ../batch --include=*.ts | grep -iE "grain|/project"            # batch imports NOTHING inward → expect none
-grep -rn "import" ../grain/packages --include=*.ts | grep -i "batch"             # grain imports NOTHING from batch (only its OpChannel port) → expect none
+grep -rnE "(\bfrom|\bimport)[[:space:]]*\(?[[:space:]]*['\"][^'\"]*(grain|/project)" ../batch --include=*.ts --exclude-dir=node_modules | grep -vE ':[0-9]+:[[:space:]]*(\*|//)'   # batch imports NOTHING inward → expect none
+grep -rnE "(\bfrom|\bimport)[[:space:]]*\(?[[:space:]]*['\"](@tjakoen/batch|(\.\./)+batch)" ../grain/packages/grain --include=*.ts --exclude-dir=node_modules | grep -vE ':[0-9]+:[[:space:]]*(\*|//)'   # grain imports NOTHING from batch (only its OpChannel port) → expect none
 ```
-Only `tjakoen.github.io/server.ts` wires the layers. New design-system work lives in `grain/` by default; `mill/`/`tjakoen.github.io/` sit above grain (`batch → grain → mill`), consume, never reverse.
+Only `tjakoen.github.io/src/server.ts` wires the layers. New design-system work lives in `grain/` by default; `mill/`/`tjakoen.github.io/` sit above grain (`batch → grain → mill`), consume, never reverse.
 
 ### 3. One vocabulary / no magic strings / SSOT — CONVENTIONS §3, AI-INTERFACE §1
 - **No magic strings.** Any string referenced twice is a vocabulary → defined once (TS `const`/registry, or a single named-const block in a browser module). Verbs/surfaces come from `grain/ai/contract.ts`, referenced in TS; theming attrs/values/control-names come from the const block in `grain/scripts/theme.js`. The manifest is harvested, never hand-typed.
